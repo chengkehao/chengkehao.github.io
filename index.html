@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kehao Cheng 程柯豪 | Mathematics</title>
+  <meta name="description" content="Kehao Cheng, mathematics PhD student at Peking University. Research, preprints, notes and teaching.">
+  <style>
+    :root { --teal:#206d89; --link:#11637f; --line:#d6e1e5 }
+    * { box-sizing:border-box }
+    html { scroll-padding-top:1.5rem }
+    body { margin:0; color:#242b30; background:white; font:1.025rem/1.65 Arial,Helvetica,sans-serif; overflow-wrap:anywhere }
+    .wrap { width:min(85%,69rem); margin:auto }
+    a { color:var(--link); text-underline-offset:.16em; text-decoration-color:#78a6b8; text-decoration-thickness:1px }
+    a:hover { color:#003d54; text-decoration-color:currentColor }
+    a:focus-visible { outline:2px solid var(--teal); outline-offset:4px }
+    header { border-bottom:1px solid #e4eaed }
+    .bar,nav,.brand,footer { display:flex; align-items:center; flex-wrap:wrap }
+    .bar,footer { justify-content:space-between }
+    .bar { min-height:4.55rem; padding:.65rem 0; gap:.65rem }
+    .brand,nav a { text-decoration:none }
+    .brand { gap:.7rem; font-size:1.18rem; color:#263b44 }
+    nav { gap:.35rem 1.6rem; font-size:1rem }
+    nav a { padding:.4rem 0 .25rem; color:#343d41; border-bottom:2px solid transparent }
+    nav a:hover,nav a[aria-current] { color:var(--teal); border-color:var(--teal) }
+    .bio { max-width:52rem; margin:3rem 0 3.15rem; font-size:1.075rem; line-height:1.68 }
+    h1,h2 { font-weight:400; line-height:1.2; color:var(--teal); margin:0 }
+    h1 { font-size:clamp(2.35rem,3.8vw,3.1rem); letter-spacing:-.025em; margin-bottom:1.35rem }
+    h1 span { display:inline-block; font-family:"Kaiti SC",KaiTi,STKaiti,"Noto Serif CJK SC","Songti SC",serif; font-size:.74em; letter-spacing:.065em; margin-left:.22em; white-space:nowrap }
+    p { margin:0 }
+    .bio p+p { margin-top:.88rem }
+    section { margin-bottom:2.55rem }
+    h2 { display:flex; align-items:center; gap:1.15rem; font-size:1.76rem; margin-bottom:1.05rem }
+    h2::after { content:""; height:1px; flex:1; background:var(--line) }
+    section:target h2::after { background:linear-gradient(to right,#46889f,var(--line) 45%) }
+    ul { margin:0; padding-left:1.32rem; list-style:square }
+    li { padding-left:.17rem }
+    li::marker { color:var(--teal); font-size:.85em }
+    li+li { margin-top:.35rem }
+    .title { font-weight:600 }
+    .links { white-space:nowrap; font-size:.95rem; color:#65737a; margin-left:.35rem }
+    footer { border-top:1px solid var(--line); color:#65737a; font-size:.9rem; padding:1.1rem 0 1.8rem }
+    @media(max-width:51rem) {
+      .wrap { width:90% }
+      .bar { flex-direction:column; align-items:start; padding:1rem 0 .3rem; gap:.35rem }
+      nav { gap:.35rem 1rem; font-size:.94rem }
+      h1 { font-size:clamp(1.65rem,7.7vw,2.55rem); margin-bottom:1.1rem }
+      h2 { font-size:1.52rem; gap:.85rem; margin-bottom:.8rem }
+      .bio { margin:2rem 0 }
+      section { margin-bottom:2rem }
+      .links { display:block; margin:.24rem 0 0 }
+      .brand { font-size:1.08rem }
+      body,.bio { font-size:1rem }
+    }
+    @media print { header,footer a { display:none } }
+  </style>
+</head>
+<body id="home">
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#home">
+        <svg width="34" height="34" viewBox="-22 -22 44 44" aria-hidden="true" fill="none" stroke="#176883" stroke-width="2.1">
+          <ellipse rx="9" ry="20"/><ellipse rx="9" ry="20" transform="rotate(60)"/><ellipse rx="9" ry="20" transform="rotate(120)"/>
+        </svg>
+        Kehao Cheng’s Homepage
+      </a>
+      <nav aria-label="Main">
+        <a href="#home">Home</a>
+        <a href="#preprints">Preprints</a>
+        <a href="#notes">Notes</a>
+        <a href="#teaching">Teaching</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <!-- 个人简介及邮箱。在下面的段落中直接修改英文即可。 -->
+    <div class="bio">
+      <h1>Kehao Cheng <span lang="zh-Hans">程柯豪</span></h1>
+      <p>I am a PhD student in the School of Mathematical Sciences at Peking University, advised by <a href="https://faculty.bicmr.pku.edu.cn/~ruochuan/">Ruochuan Liu</a> and <a href="https://shizhang.li/">Shizhang Li</a>.</p>
+      <p>My interests lie in algebraic geometry, <em>p</em>-adic geometry and homotopy theory. My current research focuses on the non-degeneration of the Hodge-to-de Rham spectral sequence in positive characteristic.</p>
+      <p>Email: <a href="mailto:chengkehao@stu.pku.edu.cn">chengkehao@stu.pku.edu.cn</a>
+        <span hidden data-attachment="cv.pdf"> &nbsp; <a class="title" href="cv.pdf">CV</a></span>
+      </p>
+    </div>
+
+    <!-- Preprints · 增加一条时，复制下方完整的 li 标签并修改文字和链接。 -->
+    <section id="preprints">
+      <h2>Preprints</h2>
+      <ul>
+        <li>
+          <a class="title" href="https://arxiv.org/abs/2610.35243">The Hodge-to-de Rham spectral sequence can be arbitrarily non-degenerate in positive characteristic</a>
+          <span class="links">[<a href="https://arxiv.org/abs/2610.35243">arXiv:2610.35243</a>] [<a href="https://arxiv.org/pdf/2610.35243">PDF</a>]</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Notes · 增加一条时，复制下方完整的 li 标签并修改文字和链接。 -->
+    <section id="notes">
+      <h2>Notes</h2>
+      <ul>
+        <li>
+          A Note on Purity for Vector Bundles on Regular Surfaces
+          <span hidden class="links" data-attachment="purity.pdf">[<a href="purity.pdf">PDF</a>]</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Teaching · 增加一条时，复制下方完整的 li 标签并修改文字和链接。 -->
+    <section id="teaching">
+      <h2>Teaching</h2>
+      <ul>
+        <li>
+          Advanced Mathematics II, Spring 2023–2026
+        </li>
+        <li>
+          Advanced Mathematics I, Fall 2024 and 2025
+        </li>
+        <li>
+          Linear Algebra I, Fall 2022
+        </li>
+      </ul>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>Last updated December 2026</span>
+    <a href="#home">Back to top</a>
+  </footer>
+  <script>
+    function markSection() {
+      for (const link of document.querySelectorAll("nav a")) {
+        if (link.hash === (location.hash || "#home")) link.setAttribute("aria-current","location");
+        else link.removeAttribute("aria-current");
+      }
+    }
+    markSection();
+    window.addEventListener("hashchange",markSection);
+    // 只在同目录中已有相应 PDF 时显示附件链接。
+    for (const item of document.querySelectorAll("[data-attachment]")) {
+      fetch(item.dataset.attachment,{method:"HEAD"}).then(response => {
+        if (response.ok && response.headers.get("content-type")?.includes("application/pdf")) item.removeAttribute("hidden");
+      }).catch(()=>{});
+    }
+  </script>
+</body>
+</html>
